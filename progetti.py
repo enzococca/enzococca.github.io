@@ -263,6 +263,24 @@ STRATI = [
                 "extra": None,
             },
             {
+                "nome": "RegisterS",
+                "url": None,
+                "privato": True,
+                "meta": "Swift · Kotlin · Electron · iOS / Android / macOS / Windows / Linux",
+                "it": "Registratore di schermo con un tasto e due interruttori, microfono e camera "
+                      "frontale: per le guide video e per documentare un'app mentre la usi. Sul "
+                      "computer registra lo schermo intero, una finestra o un'area; ogni video si "
+                      "taglia togliendo più pezzi, si comprime, si salva in Foto o Galleria e si "
+                      "condivide.",
+                "en": "A screen recorder with one button and two switches, microphone and front "
+                      "camera: for video guides and for documenting an app while you use it. On the "
+                      "computer it records the whole screen, one window or an area; every video can "
+                      "be trimmed by cutting out several pieces, compressed, saved to Photos or the "
+                      "Gallery and shared.",
+                "tag": ["ReplayKit", "Electron", "video"],
+                "extra": None,
+            },
+            {
                 "nome": "Create Layer",
                 "url": "https://github.com/enzococca/createlayer",
                 "privato": False,
