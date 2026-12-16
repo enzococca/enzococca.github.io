@@ -451,6 +451,43 @@ JS = """
 """
 
 
+# Barra informativa in fondo alla pagina: solo un avviso (il sito non ha cookie),
+# niente consenso. Chiusa una volta resta chiusa (localStorage "avviso-privacy").
+AVVISO = """<!-- avviso-privacy -->
+<div id="avviso-privacy" role="region" aria-label="Privacy" hidden>
+  <p>""" + due_lingue("Questo sito non usa cookie né strumenti di tracciamento.",
+                      "This site uses no cookies and no tracking.") + \
+    ' <a href="privacy.html">' + due_lingue("Informativa privacy", "Privacy notice") + """</a></p>
+  <button type="button">OK</button>
+</div>
+<style>
+#avviso-privacy{position:fixed;left:0;right:0;bottom:16px;margin:0 auto;z-index:9999;display:flex;align-items:center;gap:14px;
+  width:fit-content;max-width:calc(100% - 24px);padding:10px 10px 10px 18px;border-radius:12px;
+  background:#16242e;color:#e6eef1;box-shadow:0 8px 30px -8px rgba(0,0,0,.45);
+  font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+#avviso-privacy[hidden]{display:none}
+#avviso-privacy p{margin:0;flex:1 1 auto;min-width:0}
+#avviso-privacy a{color:#7fd6c9;text-underline-offset:3px}
+#avviso-privacy button{flex:none;font:600 14px/1 inherit;font-family:inherit;padding:9px 16px;border:0;border-radius:8px;background:#4fc4b4;color:#0e171d;cursor:pointer}
+#avviso-privacy button:focus-visible,#avviso-privacy a:focus-visible{outline:2px solid #7fd6c9;outline-offset:2px}
+[data-tema="scuro"] #avviso-privacy{background:#e6eef1;color:#16242e}
+[data-tema="scuro"] #avviso-privacy a{color:#0f7d7a}
+[data-tema="scuro"] #avviso-privacy button{background:#0f7d7a;color:#fff}
+@media print{#avviso-privacy{display:none}}
+</style>
+<script>
+(function(){
+  var b=document.getElementById("avviso-privacy"),k="avviso-privacy";
+  try{if(localStorage.getItem(k))return;}catch(e){}
+  b.hidden=false;
+  b.querySelector("button").addEventListener("click",function(){
+    b.hidden=true;try{localStorage.setItem(k,"1");}catch(e){}
+  });
+})();
+</script>
+<!-- /avviso-privacy -->
+"""
+
 def costruisci():
     pagina = f"""<!doctype html>
 <html lang="en">
@@ -551,7 +588,7 @@ def costruisci():
 </footer>
 
 <script>{JS}</script>
-</body>
+{AVVISO}</body>
 </html>
 """
     (RADICE / "index.html").write_text(pagina, encoding="utf-8")
