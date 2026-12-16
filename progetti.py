@@ -264,8 +264,8 @@ STRATI = [
             },
             {
                 "nome": "RegisterS",
-                "url": None,
-                "privato": True,
+                "url": "https://github.com/enzococca/registerS",
+                "privato": False,
                 "meta": "Swift · Kotlin · Electron · iOS / Android / macOS / Windows / Linux",
                 "it": "Registratore di schermo con un tasto e due interruttori, microfono e camera "
                       "frontale: per le guide video e per documentare un'app mentre la usi. Sul "
