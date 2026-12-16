@@ -278,7 +278,7 @@ STRATI = [
                       "be trimmed by cutting out several pieces, compressed, saved to Photos or the "
                       "Gallery and shared.",
                 "tag": ["ReplayKit", "Electron", "video"],
-                "extra": None,
+                "extra": ("Scarica", "Download", "https://enzococca.github.io/registerS/"),
             },
             {
                 "nome": "Create Layer",
