@@ -37,7 +37,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           python3 build.py --github
-          mkdir -p _sito && cp index.html _sito/
+          mkdir -p _sito && cp -R index.html privacy.html fonts _sito/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

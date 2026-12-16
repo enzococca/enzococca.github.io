@@ -467,9 +467,7 @@ def costruisci():
 <meta name="theme-color" content="#0F1316" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%8F%BA</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>{CSS}</style>
 </head>
 <body>
@@ -541,6 +539,7 @@ def costruisci():
       <a href="https://github.com/{UTENTE}">github.com/{UTENTE}</a>
       <a href="https://github.com/pyarchinit/pyarchinit">pyArchInit</a>
       <a href="https://{UTENTE}.github.io/photo3d-guida">{due_lingue("Guida Photo3D", "Photo3D guide")}</a>
+      <a href="privacy.html">{due_lingue("Privacy e cookie", "Privacy &amp; cookies")}</a>
     </div>
     {due_lingue(
       "I progetti segnati come <em>Privati</em> sono in sviluppo o non ancora pubblicati: "

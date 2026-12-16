@@ -135,8 +135,8 @@ STRATI = [
         "progetti": [
             {
                 "nome": "Photo3D",
-                "url": None,
-                "privato": True,
+                "url": "https://github.com/enzococca/photo3d",
+                "privato": False,
                 "meta": "Swift · Kotlin · Python · iOS / Android / macOS / Windows / Linux",
                 "it": "Fotogrammetria che sta in tasca e gira sul tuo computer. Scatti con il "
                       "telefono o pianifichi un volo con un drone DJI, e il tuo Mac, Windows o Linux "
